@@ -1,0 +1,6 @@
+* Precharge RC: 29.2 V pack (8 x 3.65), 100 ohm, 470 uF load
+V1 in 0 PULSE(0 29.2 1m 1u 1u 1 2)
+R1 in out 100
+C1 out 0 470u
+.tran 0.1m 400m
+.end

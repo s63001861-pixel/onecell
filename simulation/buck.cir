@@ -1,0 +1,12 @@
+* Open-loop buck starting model: 12 V in, about 3.3 to 3.6 V out, 200 kHz
+V1 in 0 12
+Vg g 0 PULSE(0 5 0 10n 10n 1.6u 5u)
+S1 in sw g 0 SWM
+D1 0 sw DM
+L1 sw out 22u
+C1 out 0 100u
+R1 out 0 3.6
+.model SWM SW(Ron=50m Roff=1Meg Vt=2.5 Vh=0.1)
+.model DM D(Is=1u N=1.05 Rs=20m)
+.tran 0 5m 0 50n
+.end
